@@ -49,12 +49,12 @@ On newer versions, the App battery management was moved to _system settings → 
 <div class="img-block">
   <figure>
     <img src="/assets/img/realme/realme_power_saving_settings.jpg">
-    <figcaption>1. Open the Battery section and find Power saving settings.</figcaption>
+    <figcaption>1. Open the Battery section <br> and find Power saving settings.</figcaption>
   </figure>
 
   <figure>
     <img src="/assets/img/realme/realme_app_battery_management.jpg">
-    <figcaption>Open App battery management and find the app in the list.</figcaption>
+    <figcaption>2. Open the App battery management <br> and find the app in the list.</figcaption>
   </figure>
 </div>
 
@@ -97,6 +97,22 @@ On newer versions, the App battery management was moved to _system settings → 
 * <strong>Sleep stand-by optimization</strong> - automatically enables low power mode when the system thinks you are asleep.
 
 
+## Display pop-up windows of applications running in the background
+
+This feature needs to be turned on for alarm apps, so they can launch the alarm screen even if you are not actively using the alarm app at the moment.
+
+<div class="img-block">
+  <figure>
+    <img src="/assets/img/realme/realme_pop_up_1.jpg">
+    <figcaption>In settings -> Apps -> Special access section</figcaption>
+  </figure>
+
+   <figure>
+    <img src="/assets/img/realme/realme_pop_up_2.jpg">
+    <figcaption>Display pop-up windows of applications running in the background</figcaption>
+  </figure>  
+</div>
+
 ## Performance mode
 
 <div class="img-block">
@@ -112,12 +128,28 @@ On newer versions, the App battery management was moved to _system settings → 
 </div>
 
 
-* <strong>High-performance</strong> - consumes more power, mode for online gaming for example
+* <strong>High-performance</strong> - consumes more power, mode for online gaming, for example
 
 * <strong>Smart Performance Mode</strong> - optimized mode depending on the workload, may break background processes
 
 *  <strong>No Performance Improvement</strong> - no additional boost of performance
 
+## Battery mode
+
+Similar to the previous Performance mode on older versions, with a different name. 
+
+
+<div class="img-block">
+  <figure>
+    <img src="/assets/img/realme/realme_battery_mode_1.jpg">
+    <figcaption>Battery -> Battery mode</figcaption>
+  </figure>
+
+  <figure>
+    <img src="/assets/img/realme/realme_battery_mode_2.jpg">
+    <figcaption>Available options</figcaption>
+  </figure>
+</div>
 
 ## App quick freeze
 
